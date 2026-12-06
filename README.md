@@ -52,5 +52,5 @@ Exception Handling
 
 End-to-End Testing
 
-**The project integrates SAP SuccessFactors → SAP S/4HANA → SFTP → Email Notification and automates employee data synchronization.
-**
+The project integrates SAP SuccessFactors → SAP S/4HANA → SFTP → Email Notification and automates employee data synchronization.
+
